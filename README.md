@@ -20,6 +20,9 @@ You can try the app directly on Streamlit Cloud:
 
 👉 [Click here to run the app](https://moodmeter-hwibybk4f6qfxmdnek4tzt.streamlit.app)
 
+Here is a screenshot of the app interface:
+<img width="1251" height="754" alt="Screenshot 1447-03-10 at 8 43 26 AM" src="https://github.com/user-attachments/assets/6676d3c5-b0fc-4b57-a89a-1e2bea8e16a9" />
+
 ---
 ## 🚀 Usage
 
